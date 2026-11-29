@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
   <Icon>https://avatars.githubusercontent.com/u/213004122?v=4</Icon>
-  <Profile>RayLabs builds automation tooling for self-hosters. Contributions, bug reports, and ideas are always welcome.</Profile>
-  <WebPage>https://github.com/RayLabsHQ</WebPage>
+  <Profile>RayLabs makes Gitea Mirror, a self-hosted app that mirrors repositories from GitHub, GitLab, Gitea, Forgejo or any git URL into Gitea or Forgejo. Bug reports and questions go to the project's GitHub issues.</Profile>
+  <WebPage>https://gitea-mirror.raylabs.io/</WebPage>
 </Maintainer>
